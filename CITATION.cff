@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the exact software release and the separately versioned research dataset used."
+message: "Cite the article below and the exact software release and research dataset version DOIs used."
 title: "DepFailBench: controlled dependency-failure evaluation of generated backend services"
 type: software
 authors:
@@ -20,3 +20,13 @@ keywords:
   - backend services
   - resilience
   - software testing
+preferred-citation:
+  type: article
+  authors:
+    - given-names: "Priyank"
+      family-names: "Agrawal"
+      orcid: "https://orcid.org/0009-0004-3230-8277"
+  title: "DepFailBench: Task-dependent effects of resilience requirements on LLM-generated backend services"
+  journal: "Array"
+  year: 2026
+  doi: "10.1016/j.array.2026.101556"

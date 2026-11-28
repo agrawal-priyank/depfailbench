@@ -4,6 +4,12 @@ DepFailBench checks saved Python/FastAPI backend services under controlled downs
 
 Software **v1.2.0** and research dataset **v2.0.0** were published on 24 October 2026. Both version-specific archives are publicly accessible: [software DOI](https://doi.org/10.5281/zenodo.23627089), [research dataset DOI](https://doi.org/10.5281/zenodo.23626768) and [GitHub release](https://github.com/agrawal-priyank/depfailbench/releases/tag/v1.2.0). Priyank Agrawal is the sole author and maintainer. Software and documentation are MIT-licensed; research records use their separately scoped CC BY 4.0 notice in `DATA_LICENSE.md`.
 
+## Published paper
+
+Priyank Agrawal. **DepFailBench: Task-dependent effects of resilience requirements on LLM-generated backend services.** *Array* (2026), article 101556. [https://doi.org/10.1016/j.array.2026.101556](https://doi.org/10.1016/j.array.2026.101556).
+
+When using the study or benchmark, cite the article and the exact software and dataset version DOIs used. Software v1.2.0, dataset v2.0.0 and the separately archived [Supplementary Material S7 reporting additions](https://doi.org/10.5281/zenodo.24489113) remain version-specific research objects.
+
 ## Reproduce the reported analysis first
 
 Obtain the accompanying expanded research dataset archive, `Supplementary_Material_S2.zip`, from the version-specific dataset record [10.5281/zenodo.23626768](https://doi.org/10.5281/zenodo.23626768). Its SHA256 is `4a70538f1fdf7efb6ad0a7186b9a8e3c044fd0d89b74e77969590bd081bc2bfa`. It contains 4,320 outcomes, including one incomplete/no-source output; 4,319 source files; and 38,880 current measurements. Historical 320-program evidence is separately identified and must not be pooled with the expanded cohort.
